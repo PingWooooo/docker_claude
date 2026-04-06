@@ -1,0 +1,160 @@
+{
+  "source": "ghg-scope.md",
+  "total_pages": 12,
+  "slides": [
+    {
+      "page": 1,
+      "layout": "cover",
+      "title": "製造業 GHG 三大範疇盤查指南",
+      "subtitle": "Scope 1 / 2 / 3 定義、計算方法與揭露趨勢",
+      "source": "ghg-scope.md"
+    },
+    {
+      "page": 2,
+      "layout": "stats",
+      "title": "製造業碳排放關鍵數字",
+      "stats_data": [
+        {"number": "70%+", "unit": "佔比", "label": "製造業範疇三佔總排放"},
+        {"number": "15", "unit": "個類別", "label": "範疇三涵蓋類別數"},
+        {"number": "22,000+", "unit": "家企業", "label": "2022年CDP揭露企業數"},
+        {"number": "81%", "unit": "S&P500", "label": "已申報範疇一與二"}
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "bar_chart",
+      "title": "製造業三大範疇排放比例（%）",
+      "chart_data": [
+        {"label": "範疇一\n直接排放", "value": 15, "unit": "%"},
+        {"label": "範疇二\n能源間接", "value": 10, "unit": "%"},
+        {"label": "範疇三\n價值鏈間接", "value": 75, "unit": "%"}
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "timeline",
+      "title": "GHG Protocol 發展歷程",
+      "timeline_data": [
+        {"year": "1998", "event": "WRI 與 WBCSD 共同創立 GHG Protocol"},
+        {"year": "2001", "event": "企業盤查標準（Corporate Standard）首次發布"},
+        {"year": "2011", "event": "範疇三標準與產品生命週期標準正式發布"},
+        {"year": "2015", "event": "逾 40 個國家建立 GHG 強制申報機制"},
+        {"year": "2023", "event": "歐盟 CSRD 通過，擴大強制揭露範圍"},
+        {"year": "2026", "event": "全球主要市場範疇三揭露進入強制階段"}
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "two_column",
+      "title": "範疇一 vs 範疇二：核心差異",
+      "left_column": {
+        "title": "範疇一｜直接排放",
+        "points": [
+          "企業擁有或控制的排放源",
+          "固定燃燒源：鍋爐、熔爐、渦輪機",
+          "移動燃燒源：公司車輛",
+          "製程排放：化學反應逸散",
+          "可透過燃料替換、製程改善直接降低"
+        ]
+      },
+      "right_column": {
+        "title": "範疇二｜能源間接排放",
+        "points": [
+          "購買電力、蒸汽、熱能、冷能",
+          "排放發生於能源生產端",
+          "可用「市場基礎法」或「地區基礎法」計算",
+          "購買再生能源憑證（REC）可降低數值",
+          "台灣用電排放係數：0.509 kgCO₂e/kWh"
+        ]
+      }
+    },
+    {
+      "page": 6,
+      "layout": "bullets",
+      "title": "範疇三：15 個類別一覽",
+      "bullets": [
+        "【上游 8 類】①購買貨品與服務 ②資本財 ③燃料與能源相關活動 ④上游運輸配送 ⑤營運廢棄物 ⑥商務差旅 ⑦員工通勤 ⑧上游租賃資產",
+        "【下游 7 類】⑨下游運輸配送 ⑩已售產品加工 ⑪已售產品使用 ⑫已售產品廢棄處理 ⑬下游租賃資產 ⑭特許加盟 ⑮投資",
+        "製造業最重大類別：①購買貨品、⑨下游運輸、⑪產品使用階段",
+        "各類別須個別評估「重大性」，並優先揭露高排放類別"
+      ]
+    },
+    {
+      "page": 7,
+      "layout": "bar_chart",
+      "title": "製造業價值鏈排放分布（平均值）",
+      "chart_data": [
+        {"label": "上游供應鏈", "value": 45, "unit": "%"},
+        {"label": "直接營運\n(範疇一+二)", "value": 23, "unit": "%"},
+        {"label": "下游價值鏈", "value": 32, "unit": "%"}
+      ]
+    },
+    {
+      "page": 8,
+      "layout": "two_column",
+      "title": "三大計算方法比較",
+      "left_column": {
+        "title": "方法類型",
+        "points": [
+          "活動數據法",
+          "支出法（花費基礎）",
+          "供應商特定數據法",
+          "混合方法"
+        ]
+      },
+      "right_column": {
+        "title": "適用情境與精準度",
+        "points": [
+          "最精準：需完整製程數據，適用自有設施",
+          "快速盤點：用採購金額×排放係數，精準度低",
+          "最佳實務：直接取得供應商一手碳排數據",
+          "混合使用，依資料可得性選擇各類別方法"
+        ]
+      }
+    },
+    {
+      "page": 9,
+      "layout": "bar_chart",
+      "title": "企業範疇三揭露率現況（2022年）",
+      "chart_data": [
+        {"label": "S&P500\n範疇一+二", "value": 81, "unit": "%"},
+        {"label": "美國企業\n範疇三", "value": 30, "unit": "%"},
+        {"label": "MSCI全球\n範疇三", "value": 18, "unit": "%"},
+        {"label": "CDP\n範疇三佔比", "value": 75, "unit": "%"}
+      ]
+    },
+    {
+      "page": 10,
+      "layout": "timeline",
+      "title": "全球 ESG 強制揭露法規時程",
+      "timeline_data": [
+        {"year": "2023", "event": "歐盟 CSRD 通過：2024年起大型企業強制揭露"},
+        {"year": "2024", "event": "美國 SEC 提案：上市公司須申報範疇一、二"},
+        {"year": "2025", "event": "日本 FSA 規則生效，影響約 4,000 家企業"},
+        {"year": "2026", "event": "台灣金管會 ESG 揭露擴大至上市中小企業"},
+        {"year": "2027", "event": "歐盟 CBAM 碳邊境調整機制全面實施"}
+      ]
+    },
+    {
+      "page": 11,
+      "layout": "stats",
+      "title": "製造業落實範疇三的優先行動",
+      "stats_data": [
+        {"number": "Step 1", "unit": "", "label": "重大性評估：篩選高排放類別"},
+        {"number": "Step 2", "unit": "", "label": "供應商數據收集：建立詢問機制"},
+        {"number": "Step 3", "unit": "", "label": "設定減量目標：對齊 SBTi 1.5°C"},
+        {"number": "Step 4", "unit": "", "label": "年度揭露：CDP / GRI / TCFD"}
+      ]
+    },
+    {
+      "page": 12,
+      "layout": "closing",
+      "title": "結論：製造業碳盤查三大要點",
+      "bullets": [
+        "範疇三是製造業最大碳排來源（70%+），也是減碳潛力最大的區域，必須優先盤查",
+        "從重大性評估出發，聚焦採購貨品、下游運輸、產品使用三大類別，建立供應商數據收集機制",
+        "全球法規強制揭露趨勢不可逆，提前布局範疇三盤查即是競爭優勢"
+      ]
+    }
+  ]
+}

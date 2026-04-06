@@ -1,0 +1,28 @@
+services:
+  claude:
+    build:
+      context: ../../          # 指向根目錄的 Dockerfile
+      dockerfile: Dockerfile
+    image: claude-code-sandbox  # 和 API 共用同一個 image
+    container_name: claude-pro
+
+    stdin_open: true
+    tty: true
+
+    volumes:
+      - ../../workspace-pro:/workspace
+      - ../../skills:/home/claude/.claude/skills:ro
+      # Pro 帳號的認證獨立存放，不和 API 混在一起
+      - claude-pro-auth:/home/claude/.claude
+
+    deploy:
+      resources:
+        limits:
+          memory: 4g
+          cpus: "2.0"
+
+    security_opt:
+      - no-new-privileges:true
+
+volumes:
+  claude-pro-auth:   # 保存 OAuth 登入狀態
